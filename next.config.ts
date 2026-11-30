@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  ...(process.env.CF_RECETTE === "1" ? { output: "export", images: { unoptimized: true } } : {}),
 };
 
 export default nextConfig;

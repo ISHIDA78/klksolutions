@@ -73,7 +73,7 @@ export default function Contact() {
             {/* Colonne de Droite : Le Formulaire */}
             <div className="lg:w-2/3">
               <div className="bg-white p-8 md:p-10 rounded-2xl shadow-sm border border-gray-100">
-                <form action="https://formspree.io/f/xnjgbwkn" method="POST" className="space-y-6">
+                <form action={process.env.NEXT_PUBLIC_KLK_CONTACT_ACTION || "https://formspree.io/f/xnjgbwkn"} method="POST" className="space-y-6">
                   
                   {/* Ligne 1 : Nom et Société */}
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
