@@ -8,7 +8,9 @@
     "start": "next start",
     "lint": "eslint",
     "cf:build": "CF_RECETTE=1 NEXT_PUBLIC_KLK_CONTACT_ACTION=/__recette/contact next build",
-    "cf:deploy": "wrangler deploy"
+    "cf:deploy": "wrangler deploy",
+    "cf:build:production": "CF_STATIC_EXPORT=1 next build",
+    "cf:deploy:production": "wrangler deploy --config wrangler.production.jsonc"
   },
   "dependencies": {
     "next": "16.1.6",
